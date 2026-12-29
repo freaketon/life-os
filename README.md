@@ -306,7 +306,7 @@ Primary button:
 Apply For Private OS
 
 Primary button link:
-STRIPE_PRIVATE_OS_LINK
+BOOKING_CALL_LINK
 
 Secondary button:
 Book A Fit Call
@@ -371,7 +371,7 @@ Start With Blueprint → STRIPE_BLUEPRINT_LINK
 
 Build My System → STRIPE_BUILD_LINK
 
-Apply For Private OS → STRIPE_PRIVATE_OS_LINK
+Apply For Private OS → BOOKING_CALL_LINK
 
 Book A Fit Call → BOOKING_CALL_LINK
 
