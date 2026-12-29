@@ -2,7 +2,7 @@ export type Deliverable = string | { text: string; kind: string };
 
 export type Copy = {
   meta: { title: string; description: string; ogTitle: string; ogDescription: string };
-  nav: { manifesto: string; how: string; packages: string; faq: string; book: string };
+  nav: { manifesto: string; how: string; lifeOsAi: string; packages: string; faq: string; book: string };
   hero: {
     eyebrow: string;
     h1a: string;
@@ -32,6 +32,31 @@ export type Copy = {
     deliverablesLabel: string;
     steps: { n: string; title: string; copy: string; deliverables: string[] }[];
   };
+  proof: {
+    label: string;
+    h2a: string;
+    h2b: string;
+    lines: string[];
+    name: string;
+    role: string;
+    listLabel: string;
+    items: { title: string; copy: string; scope?: string }[];
+    cta: string;
+  };
+  lifeOsAi: {
+    label: string;
+    h2a: string;
+    h2b: string;
+    intro: string;
+    items: { title: string; copy: string }[];
+    planLabel: string;
+    price: string;
+    priceUnit: string;
+    planLines: string[];
+    planNote: string;
+    ctaPackages: string;
+    ctaCall: string;
+  };
   packages: {
     label: string;
     h2a: string;
@@ -45,6 +70,7 @@ export type Copy = {
       priceUnit: string;
       desc: string;
       outcome: string;
+      credit?: string;
       deliverables: Deliverable[];
       primaryLabel: string;
       secondaryLabel: string;
@@ -81,6 +107,7 @@ const en: Copy = {
   nav: {
     manifesto: "Manifesto",
     how: "How it works",
+    lifeOsAi: "LifeOS AI",
     packages: "Packages",
     faq: "FAQ",
     book: "Book a fit call",
@@ -140,7 +167,7 @@ const en: Copy = {
   how: {
     label: "How it works",
     h2a: "Three steps to a life",
-    h2b: "runs itself.",
+    h2b: "that runs itself.",
     intro:
       "This is not coaching. It is not therapy. It is a real system, built around how your life actually breaks, so the parts that keep failing stop failing.",
     deliverablesLabel: "Deliverables",
@@ -169,6 +196,57 @@ const en: Copy = {
       },
     ],
   },
+  proof: {
+    label: "Proof",
+    h2a: "The first life it runs",
+    h2b: "is mine.",
+    lines: [
+      "For years my brain did the job of a system.",
+      "So I built the system.",
+      "The one I install for you is the same one I run my own life on.",
+    ],
+    name: "Alejandro Arango",
+    role: "I build it. I live on it.",
+    listLabel: "What you can hold me to",
+    items: [
+      { title: "You approve the plan first", copy: "Nothing gets built until you say yes." },
+      { title: "You own your accounts", copy: "The tools we pick are yours. So is the access." },
+      {
+        title: "You keep the guide",
+        copy: "It is written in plain words. You can change anything later without me.",
+        scope: "The Install · Private OS",
+      },
+      {
+        title: "I check in after 30 days",
+        copy: "We fix whatever real life broke.",
+        scope: "The Install · Private OS",
+      },
+    ],
+    cta: "Ask me about my own system",
+  },
+  lifeOsAi: {
+    label: "LifeOS AI",
+    h2a: "Text your system.",
+    h2b: "It knows your setup.",
+    intro:
+      "LifeOS AI is the private messaging layer that runs on your Carry-Less system. You write to it. It answers from what we set up together.",
+    items: [
+      { title: "Your setup", copy: "The system we wired around your life." },
+      { title: "Your goals", copy: "What you told it matters." },
+      { title: "Your routines", copy: "Your days and weeks, tuned to how your brain works." },
+    ],
+    planLabel: "After your first month",
+    price: "$69",
+    priceUnit: "USD / month",
+    planLines: [
+      "500 messages per month",
+      "First month included with The Install",
+      "First month included with Private OS",
+    ],
+    planNote: "Your first month also comes with 500 messages.",
+    ctaPackages: "See the packages",
+    ctaCall: "Ask a question",
+  },
   packages: {
     label: "Packages",
     h2a: "Pick where you want",
@@ -184,6 +262,7 @@ const en: Copy = {
         desc: "You get a clear plan for the exact system your life needs, before you commit to building anything. Best if you want the map first.",
         outcome:
           "By the end you know exactly what to build, in what order, and can start acting on the plan the same week, with or without me.",
+        credit: "Going on to The Install? Your $1,500 counts in full. You pay $3,000 more.",
         deliverables: [
           "Personal systems audit",
           "Open-loop and load map",
@@ -204,6 +283,7 @@ const en: Copy = {
         desc: "Your life, running on the system. Set up with you in three weeks.",
         outcome:
           "You leave with a working system running your real life and a plain guide to keep it going without me.",
+        credit: "Already have the Blueprint? You pay $3,000. Book a call first and I will send you that payment link.",
         deliverables: [
           "Your full audit: where your time, energy, and attention actually leak",
           "The complete Carry-Less system, the same one I run my own life on",
@@ -281,7 +361,7 @@ const en: Copy = {
         a: "No. Software, hosting, and third-party tools are billed separately and owned by you.",
       },
       { q: "Can you build it fully for me?", a: "Yes. That is the Private OS tier." },
-      { q: "Can I start smaller?", a: "Yes. Start with the Blueprint if you want the plan before the build." },
+      { q: "Can I start smaller?", a: "Yes. Start with the Blueprint if you want the plan before the build. If you go on to The Install, your $1,500 counts in full toward the $4,500. Book a call before you pay and I will send you a link for the remaining $3,000." },
       {
         q: "How long does it take?",
         a: "Blueprint is delivered soon after the audit. The Install is usually 2 to 3 weeks. Private OS depends on complexity.",
@@ -321,6 +401,7 @@ const es: Copy = {
   nav: {
     manifesto: "Manifiesto",
     how: "Cómo funciona",
+    lifeOsAi: "LifeOS AI",
     packages: "Paquetes",
     faq: "Preguntas",
     book: "Agenda una llamada",
@@ -380,7 +461,7 @@ const es: Copy = {
   how: {
     label: "Cómo funciona",
     h2a: "Tres pasos hacia una vida",
-    h2b: "se maneja sola.",
+    h2b: "que se maneja sola.",
     intro:
       "Esto no es coaching ni terapia. Es un sistema real, construido alrededor de cómo se rompe tu vida de verdad, para que lo que falla deje de fallar.",
     deliverablesLabel: "Entregables",
@@ -409,6 +490,57 @@ const es: Copy = {
       },
     ],
   },
+  proof: {
+    label: "Prueba",
+    h2a: "La primera vida que maneja",
+    h2b: "es la mía.",
+    lines: [
+      "Durante años mi cerebro hizo el trabajo de un sistema.",
+      "Entonces construí el sistema.",
+      "El que instalo contigo es el mismo con el que corro mi vida.",
+    ],
+    name: "Alejandro Arango",
+    role: "Lo construyo. Vivo con él.",
+    listLabel: "Lo que me puedes exigir",
+    items: [
+      { title: "Primero apruebas el plan", copy: "No se construye nada hasta que digas que sí." },
+      { title: "Las cuentas son tuyas", copy: "Las herramientas que elegimos son tuyas. El acceso también." },
+      {
+        title: "Te quedas con la guía",
+        copy: "Está escrita en palabras simples. Puedes cambiar lo que quieras después sin mí.",
+        scope: "The Install · Private OS",
+      },
+      {
+        title: "Reviso contigo a los 30 días",
+        copy: "Arreglamos lo que la vida real haya roto.",
+        scope: "The Install · Private OS",
+      },
+    ],
+    cta: "Pregúntame por mi propio sistema",
+  },
+  lifeOsAi: {
+    label: "LifeOS AI",
+    h2a: "Escríbele a tu sistema.",
+    h2b: "Conoce tu configuración.",
+    intro:
+      "LifeOS AI es la capa privada de conversación que corre sobre tu sistema Carry-Less. Tú le escribes. Te responde con lo que configuramos juntos.",
+    items: [
+      { title: "Tu configuración", copy: "El sistema que montamos alrededor de tu vida." },
+      { title: "Tus metas", copy: "Lo que le dijiste que importa." },
+      { title: "Tus rutinas", copy: "Tus días y semanas, ajustados a cómo funciona tu cabeza." },
+    ],
+    planLabel: "Después del primer mes",
+    price: "$69",
+    priceUnit: "USD / mes",
+    planLines: [
+      "500 mensajes al mes",
+      "Primer mes incluido con The Install",
+      "Primer mes incluido con Private OS",
+    ],
+    planNote: "Tu primer mes también trae 500 mensajes.",
+    ctaPackages: "Ver los paquetes",
+    ctaCall: "Hacer una pregunta",
+  },
   packages: {
     label: "Paquetes",
     h2a: "Elige dónde quieres",
@@ -424,6 +556,7 @@ const es: Copy = {
         desc: "Recibes un plan claro del sistema exacto que tu vida necesita, antes de comprometerte a construir nada. Ideal si quieres el mapa primero.",
         outcome:
           "Al final sabes exactamente qué construir, en qué orden, y puedes empezar a aplicarlo esa misma semana, conmigo o sin mí.",
+        credit: "¿Sigues con The Install? Tus $1,500 cuentan completos. Pagas $3,000 más.",
         deliverables: [
           "Auditoría de tus sistemas personales",
           "Mapa de pendientes y carga mental",
@@ -444,6 +577,7 @@ const es: Copy = {
         desc: "Tu vida, corriendo sobre el sistema. Instalado contigo en tres semanas.",
         outcome:
           "Sales con un sistema funcionando sobre tu vida real y una guía simple para mantenerlo sin mí.",
+        credit: "¿Ya tienes el Blueprint? Pagas $3,000. Agenda una llamada primero y te envío ese enlace de pago.",
         deliverables: [
           "Tu auditoría completa: dónde se fugan tu tiempo, energía y atención",
           "El sistema Carry-Less completo, el mismo con el que corro mi vida",
@@ -521,7 +655,7 @@ const es: Copy = {
         a: "No. El software, el hosting y las herramientas de terceros se pagan aparte y son tuyos.",
       },
       { q: "¿Puedes construirlo todo por mí?", a: "Sí. Ese es el nivel Private OS." },
-      { q: "¿Puedo empezar más pequeño?", a: "Sí. Empieza con el Blueprint si quieres el plan antes de construir." },
+      { q: "¿Puedo empezar más pequeño?", a: "Sí. Empieza con el Blueprint si quieres el plan antes de construir. Si sigues con The Install, tus $1,500 cuentan completos para los $4,500. Agenda una llamada antes de pagar y te envío un enlace por los $3,000 restantes." },
       {
         q: "¿Cuánto tarda?",
         a: "El Blueprint se entrega poco después de la auditoría. The Install suele tomar de 2 a 3 semanas. El Private OS depende de la complejidad.",
